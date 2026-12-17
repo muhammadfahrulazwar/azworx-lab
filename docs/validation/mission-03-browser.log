@@ -1,0 +1,6 @@
+axe home-dark 0 violations
+axe lab-invalid-dark 0 violations
+axe lab-light 0 violations
+axe lab-dark 0 violations
+PASS: all 6 presets, exact SI units, validation, cancel/restart/default, single step, pause, export, controls, 14 theme/width combinations + landscape, theme, offline; Chromium 158.0.8127.0
+PASS: hidden transition, worker-constructor fallback and worker-error restart

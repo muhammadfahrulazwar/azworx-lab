@@ -13,7 +13,7 @@ Project: [muhammadfahrulazwar/azworx-lab](https://github.com/muhammadfahrulazwar
 | Name/logo, identity and marks | Excluded from license scope; no trademark endorsement or transfer |
 | Cited publications and official license texts | Upstream terms; no grant over third-party works |
 
-No logos, stock images, datasets, vendored dependencies, third-party source code, or build artifacts are included. Package metadata `private: true` is retained to avoid npm publication.
+No third-party logos, stock images, datasets, vendored dependencies, third-party source code, or build artifacts are included. Package metadata `private: true` is retained to avoid npm publication.
 
 ## Verification and limitations
 
@@ -26,3 +26,5 @@ No logos, stock images, datasets, vendored dependencies, third-party source code
 Attribution for original documentation: AZWORX LAB project, Muhammad Fahrul Azwar (project owner), AI-assisted drafting. Identify revision, license link and modifications. Do not infer affiliation implies endorsement of any scientific result. Work-specific uncertain/third-party rights remain excluded. This review records provenance and authorization, not a legal determination.
 
 Mission 02 addendum (2026-12-17): new original `src/modules/orbital/model/*.ts` and `tests/scientific/*.ts` are AI-assisted project code under the same Apache-2.0 path scope. New original scientific explanation and review report are under the documentation CC BY 4.0 scope. All scenarios are synthetic and calculated, not imported observations, and QA logs/measurements remain evidence without CC0 dedication. No new package or imported code/assets.
+
+Mission 03 addendum (2026-12-17): new original application/runtime/UI/tests and the procedural illustration generator `scripts/draw-atlas.py` are within the Apache-2.0 software scope. The original synthetic celestial illustration `src/app/assets/celestial-plate.webp` is generated from that script (seeded mathematical patterns, no imported pixels or third-party artwork); license CC BY 4.0 to the extent rights exist. The project identity/armillary treatment remains excluded from the license as a mark. Attached design references inform the visual direction only and are not uploaded or redistributed. No new runtime or npm project dependencies; optional browser QA tools are used separately and retain upstream licenses. The previous owner authorization and rights limitation continue to apply; no legal certification is implied.
