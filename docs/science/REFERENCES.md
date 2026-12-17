@@ -1,6 +1,6 @@
 # Scientific reference index — frozen from LAB-SCI-001
 
-References below were consulted during the approved planning phase, not newly researched in Mission 01. This index is a locator for future validation and does not confer rights or evidence of executed physics tests. Current evidence level remains L0.
+References below were consulted during the approved planning phase, not newly researched in Mission 01. This index is a locator for future validation and does not confer rights or evidence of executed physics tests. The planning index does not itself confer a validation level; see the separately recorded Mission 02 candidate evidence.
 
 
 Consulted 17 December 2026; paraphrases/original derivations used instead of copied content.

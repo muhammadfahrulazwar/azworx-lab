@@ -1,14 +1,14 @@
 /**
  * LAB-SCI-001 / LAB-ARCH-001 foundation contract.
- * Type shape and source metadata only. No validation or dynamics are implemented.
+ * Typed boundary and fixed scientific metadata; numerical implementation in solver.ts.
  */
 export type Vec2 = readonly [number, number];
 export type PresetId = 'circular' | 'elliptical' | 'near-parabolic' | 'unbound' | 'equal-mass' | 'radial';
 
 export const ORBITAL_MODEL = {
   name: 'Newtonian Two-Body Problem',
-  version: '0.1.0-draft',
-  status: 'unimplemented',
+  version: '0.1.0-engine.0',
+  status: 'engine-candidate',
   frame: 'barycentric-inertial-2d',
   integrator: 'velocity-verlet-fixed-step',
   constantSet: 'CODATA-2022/IAU-2012',
@@ -18,7 +18,7 @@ export const ORBITAL_MODEL = {
   readonly presetIds: readonly PresetId[];
   readonly name: string;
   readonly version: string;
-  readonly status: 'unimplemented';
+  readonly status: 'engine-candidate';
   readonly frame: 'barycentric-inertial-2d';
   readonly integrator: 'velocity-verlet-fixed-step';
   readonly constantSet: string;

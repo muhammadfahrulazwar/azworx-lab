@@ -10,7 +10,7 @@ export function App() {
       <section aria-labelledby="foundation-title">
         <h2 id="foundation-title">Fondasi aplikasi</h2>
         <p>Model: {ORBITAL_MODEL.name}.</p>
-        <p>Engine simulasi belum tersedia. Implementasi dan validasi ilmiah merupakan tahap berikutnya.</p>
+        <p>Engine numerik kandidat tersedia di core; antarmuka simulasi interaktif belum diimplementasikan.</p>
       </section>
     </main>
   );
