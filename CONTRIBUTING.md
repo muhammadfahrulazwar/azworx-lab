@@ -1,0 +1,3 @@
+# Contributing
+
+AZWORX LAB is an independent educational project affiliated with AZWORXSCIENCE. Read AGENTS.md, docs/DECISIONS.md and approved planning. Use scoped branches and pull requests; include actual tests, provenance and rights evidence. Keep analytical reference tests separate from the production engine. Science remains bounded, educational, and explicitly limited. Do not assert independent or expert review without evidence. See LICENSING.md for path-specific terms. No merge, deployment, package publication or changes to AZWORXSCIENCE repositories without separate owner authorization.

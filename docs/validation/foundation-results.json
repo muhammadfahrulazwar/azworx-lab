@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-17",
+  "candidate_version": "0.1.0-foundation.0",
+  "git_commit": null,
+  "source_manifest": "source-sha256.json",
+  "environment": {
+    "os": "Linux",
+    "architecture": "x86_64",
+    "node": "24.24.0",
+    "npm": "11.21.3"
+  },
+  "checks": [
+    {
+      "name": "npm install --package-lock-only --ignore-scripts --no-audit --no-fund",
+      "result": "PASS"
+    },
+    {
+      "name": "npm ci --ignore-scripts --no-audit --no-fund",
+      "result": "PASS",
+      "installed": 136
+    },
+    {
+      "name": "npm run lint",
+      "result": "PASS"
+    },
+    {
+      "name": "npm run typecheck",
+      "result": "PASS"
+    },
+    {
+      "name": "npm test",
+      "result": "PASS",
+      "files": 3,
+      "passed": 5,
+      "failed": 0
+    },
+    {
+      "name": "npm run build",
+      "result": "PASS",
+      "local_gzipped_bytes": 68464
+    },
+    {
+      "name": "npm audit --json",
+      "result": "PASS",
+      "reported_vulnerabilities": 0
+    },
+    {
+      "name": "original_planning_integrity",
+      "result": "PASS",
+      "files": 7
+    }
+  ],
+  "scientific_s01_s12": "NOT IMPLEMENTED / NOT RUN",
+  "browser_e2e_accessibility_performance": "NOT RUN (later milestones)",
+  "remote_ci": "NOT RUN",
+  "deployment": "NOT AUTHORIZED",
+  "scientific_evidence": "L0 draft"
+}

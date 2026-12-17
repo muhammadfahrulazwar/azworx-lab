@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If citing this draft, identify its exact revision and unvalidated status."
+title: "AZWORX LAB — Orbital Mechanics (foundation candidate)"
+type: software
+authors:
+  - name: "AZWORX LAB project contributors"
+version: "0.1.0-foundation.0"
+abstract: "Draft foundation scaffold for an educational two-body simulation; no solver or scientific validation yet."
