@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-17",
+  "baseCommit": "350fd194d5a816bb8f772bd5e697317e66884522",
+  "modelVersion": "0.1.0-engine.0",
+  "schemaVersion": 1,
+  "node": "24.24.0",
+  "npm": "11.21.3",
+  "lint": "PASS",
+  "typecheck": "PASS",
+  "foundation": {
+    "pass": 5,
+    "fail": 0
+  },
+  "science": {
+    "pass": 12,
+    "fail": 0,
+    "ids": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12"
+    ]
+  },
+  "fullChecks": {
+    "pass": 17,
+    "fail": 0
+  },
+  "build": "PASS",
+  "auditReportedVulnerabilities": 0,
+  "initial": "S11 harness horizon failed; retained evidence",
+  "s11": {
+    "cases": 104,
+    "resourceHorizonCases": 5,
+    "totalSteps": 80729500
+  },
+  "clinicalOrOperationalValidation": false,
+  "independentHumanReview": "not performed",
+  "productIntegration": "not run (later mission)",
+  "deployment": "not authorized"
+}

@@ -1,0 +1,96 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> azworx-lab@0.1.0-foundation.0 test
+> vitest run --reporter=verbose
+
+
+ RUN  v5.1.2 <project-root>
+
+ ✓ tests/foundation/contract.test.ts > approved orbital foundation metadata (not scientific validation) > declares the approved 2D inertial barycentric frame and algorithm 3ms
+ ✓ tests/foundation/contract.test.ts > approved orbital foundation metadata (not scientific validation) > pins constants exactly as specified, not recomputed or fetched 2ms
+ ✓ tests/foundation/contract.test.ts > approved orbital foundation metadata (not scientific validation) > has exactly the six approved preset identifiers, not computed presets 0ms
+ ✓ tests/foundation/planning.test.ts > planning provenance > preserves all six source documents and the Indonesian guide byte-for-byte 8ms
+ ✓ tests/foundation/app.test.tsx > renders the foundation status without presenting a functioning simulator 14ms
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S01 constants, SI dimensions and strict conversion round trips
+LAB_SCI_METRIC {"id":"S01","maxRoundTripRelativeError":2.067951531382569e-16,"constantSet":"CODATA-2022/IAU-2012"}
+
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S02 inverse-square acceleration, pair forces and barycentric residuals
+LAB_SCI_METRIC {"id":"S02","maxCenter":9.869495399406376e-22,"maxMomentum":5.90077805996956e-22,"maxForce":2.34855287777238e-16}
+
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S03 circular trajectory over 10 periods, phase and conserved quantities
+LAB_SCI_METRIC {"id":"S03","steps":16084,"delta":0.00390625,"maxX":0.00032098872215853216,"maxW":0.0003195724251258793,"maxE":2.9107938281924817e-11,"maxH":6.8833827526759706e-15,"minR":0.9999999999999921,"maxR":1.0000076293639146,"periodRelativeError":0.000005086217641000674}
+
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S04 two eccentric ellipses against independent Kepler equation
+LAB_SCI_METRIC {"id":"S04","fixtures":[{"e":0.36,"q":0.47058823529411764,"steps":31415,"delta":0.0012610190084008008,"maxX":0.00009316410987379517,"maxW":0.00013269602355721194,"maxE":0.0000023052052835481618,"maxH":9.103828801926284e-15,"minR":0.4705896538483328,"maxR":1,"periodRelativeError":0.0000029395687906295224},{"e":0.6,"q":0.25,"steps":63581,"delta":0.0004882812499999997,"maxX":0.00006214933268908988,"maxW":0.00011891602242484269,"maxE":0.000005596830008558484,"maxH":9.103828801926284e-15,"minR":0.2500005834508176,"maxR":1,"periodRelativeError":0.0000031652395095450444}]}
+
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S01 constants, SI dimensions and strict conversion round trips 8ms
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S02 inverse-square acceleration, pair forces and barycentric residuals 15ms
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S03 circular trajectory over 10 periods, phase and conserved quantities 51ms
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S04 two eccentric ellipses against independent Kepler equation 314ms
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S05 near-parabolic and hyperbolic energy, finite outward segment, no false period
+LAB_SCI_METRIC {"id":"S05","nearEnergy":2.220446049250313e-16,"reachedRadius":10.000455214127909,"maxE":0.0000011142257128060606,"maxH":3.086420008457935e-14,"nearRadius":6.804198634112541}
+
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S06 second-order refinement at identical dimensionless time
+LAB_SCI_METRIC {"id":"S06","rows":[{"e":0.36,"time":3.9608607053869154,"errors":[0.000009316508454523758,0.000002329139072437218,5.822853916754951e-7],"ratios":[3.9999794622718414,3.999995716422225]},{"e":0.6,"time":3.104492187499998,"errors":[0.000006214934043543675,0.000001553739395227954,3.8843528959163225e-7],"ratios":[3.9999848511480023,3.999995460920719]}]}
+
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S07 retrograde mirror, canonical angles, radial speed not circular
+LAB_SCI_METRIC {"id":"S07","maxMirror":0,"retrogradeH":-1}
+
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S08 radial guard, near radial degeneracy and segment-crossing rejection
+LAB_SCI_METRIC {"id":"S08","rows":[{"steps":284223,"lastRadius":0.010025529682363364,"bracket":[1.11024609375,1.11025]},{"steps":312141,"lastRadius":0.010008451851461011,"bracket":[1.21930078125,1.2193046875]}],"craftedSegmentRejected":true}
+
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S05 near-parabolic and hyperbolic energy, finite outward segment, no false period 15ms
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S06 second-order refinement at identical dimensionless time 75ms
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S07 retrograde mirror, canonical angles, radial speed not circular 6ms
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S08 radial guard, near radial degeneracy and segment-crossing rejection 680ms
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S09 strict input domain, preservation, candidate nonfinite/overspeed/drift handling
+LAB_SCI_METRIC {"id":"S09","accepted":3,"rejectedScenarios":13,"priorPreserved":true}
+
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S10 outer guard, time and fixed-step caps, reset recovery
+LAB_SCI_METRIC {"id":"S10","rangeRadius":50.00011317610245,"rangeSteps":27099,"stepCap":3,"timeCap":0.009765625,"acceptedTime":0.0078125}
+
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S11 scale invariance and deterministic boundary/seeded refinement sweep
+LAB_SCI_METRIC {"id":"S11","scaleError":0,"cases":104,"seed":"0x5a17cafe","compared":26909831,"totalSteps":80991589,"guardTerms":23,"otherTerms":5,"guardTimeGapMax":0.000001953125000397904,"guardRadiusGapMax":0.00002809243019775108,"maxPos":0.00005715698601799839,"maxVel":0.00012546783476455962,"maxE":0.0005834656388827852,"maxH":2.661593168085119e-12,"failures":["terminal mismatch 24 null/step-limit","terminal mismatch 30 null/step-limit","terminal mismatch 36 null/step-limit","terminal mismatch 43 null/step-limit","terminal mismatch 102 null/step-limit"]}
+
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S09 strict input domain, preservation, candidate nonfinite/overspeed/drift handling 6ms
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S10 outer guard, time and fixed-step caps, reset recovery 30ms
+stdout | tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S12 100-period bounded residuals, same-step reproducibility and immutability
+LAB_SCI_METRIC {"id":"S12","rows":[{"ratio":1,"n":160849,"delta":0.00390625,"maxE":2.913819185934585e-11,"maxH":3.730349362740526e-14,"early":2.9107938281924817e-11,"late":2.913819185934585e-11,"repeatPositionError":0,"repeatVelocityError":0},{"ratio":0.8,"n":314159,"delta":0.0012610190084008008,"maxE":0.0000023052053623739965,"maxH":4.107825191113079e-14,"early":0.0000023052052835481618,"late":0.000002305205190067383,"repeatPositionError":0,"repeatVelocityError":0}]}
+
+ × tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S11 scale invariance and deterministic boundary/seeded refinement sweep 111847ms
+   → expected [ …(5) ] to deeply equal []
+ ✓ tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S12 100-period bounded residuals, same-step reproducibility and immutability 1193ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/scientific/scientific.test.ts > LAB-SCI S01–S12 (independent analytic and numerical checks) > S11 scale invariance and deterministic boundary/seeded refinement sweep
+AssertionError: expected [ …(5) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "terminal mismatch 24 null/step-limit",
++   "terminal mismatch 30 null/step-limit",
++   "terminal mismatch 36 null/step-limit",
++   "terminal mismatch 43 null/step-limit",
++   "terminal mismatch 102 null/step-limit",
++ ]
+
+ ❯ tests/scientific/scientific.test.ts:348:19
+    346|     }
+    347|     metric('S11',{scaleError,cases:sweep.length,seed:'0x5a17cafe',comp…
+    348|     expect(fails).toEqual([]);
+       |                   ^
+    349|   },180000);
+    350|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 3 passed (4)
+      Tests  1 failed | 16 passed (17)
+   Start at  14:43:54
+   Duration  114.70s (tests 100%)
+

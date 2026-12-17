@@ -5,7 +5,7 @@ describe('approved orbital foundation metadata (not scientific validation)', () 
   it('declares the approved 2D inertial barycentric frame and algorithm', () => {
     expect(ORBITAL_MODEL.frame).toBe('barycentric-inertial-2d');
     expect(ORBITAL_MODEL.integrator).toBe('velocity-verlet-fixed-step');
-    expect(ORBITAL_MODEL.status).toBe('unimplemented');
+    expect(ORBITAL_MODEL.status).toBe('engine-candidate');
   });
   it('pins constants exactly as specified, not recomputed or fetched', () => {
     expect(ORBITAL_MODEL.constantSet).toBe('CODATA-2022/IAU-2012');
